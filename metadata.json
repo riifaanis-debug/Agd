@@ -1,0 +1,7 @@
+{
+  "name": "E-Contract Signing Portal",
+  "description": "A professional Arabic-supported e-contract signing application for debt relief authorization, featuring OTP verification and digital signature workflows.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
